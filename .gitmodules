@@ -1,0 +1,18 @@
+[submodule "Metallium-kernel"]
+	path = Metallium-kernel
+	url = https://github.com/MetalliumOS/Metallium-kernel.git
+[submodule "Metallium-networking"]
+	path = Metallium-networking
+	url = https://github.com/MetalliumOS/Metallium-networking.git
+[submodule "Metallium-entropy"]
+	path = Metallium-entropy
+	url = https://github.com/MetalliumOS/Metallium-entropy.git
+[submodule "Eclipse-ui"]
+	path = Eclipse-ui
+	url = https://github.com/MetalliumOS/Eclipse-ui.git
+[submodule "Eclipse-shell"]
+	path = Eclipse-shell
+	url = https://github.com/MetalliumOS/Eclipse-shell.git
+[submodule "Metallium-greeter"]
+	path = Metallium-greeter
+	url = https://github.com/MetalliumOS/Metallium-greeter.git
